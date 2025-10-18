@@ -8,7 +8,7 @@ This page is meant to keep a track of the all the features added in the game as 
 * ✅**Movement**
 * Level1 dungeon:
   * ✅**Map: allows the fights and drops**
-  * Enemies
+  * ✅**Enemies**
   * Drops, crates, chests
 * Collectible and functioning weapon system
 * Working Inventory system
@@ -24,3 +24,5 @@ This page is meant to keep a track of the all the features added in the game as 
   * Drops, crates, chests
 
 * Health and damage system
+* ✅**Death by worldy causes**
+* Death by damage
