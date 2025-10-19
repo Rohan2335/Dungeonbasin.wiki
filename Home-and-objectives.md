@@ -14,7 +14,7 @@ This page is meant to keep a track of the all the features added in the game as 
 * Working Inventory system
 
 * Level2 dungeon:
-  * Map: allows the fights and drops
+  * ✅**Map: allows the fights and drops**
   * Enemies
   * Drops, crates, chests
 
